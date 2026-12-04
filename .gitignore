@@ -1,0 +1,10 @@
+# Rebuilt by src/build_database.py
+data/ai_investment.db
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# OS
+.DS_Store
